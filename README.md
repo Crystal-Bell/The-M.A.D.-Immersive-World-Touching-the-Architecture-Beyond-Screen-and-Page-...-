@@ -525,3 +525,61 @@ Animator & Sound-Designer Add-On (Revised Trolley, Overshoot & Nod)
 | Beat 3 — "Got It!", Brush-Off & Quiet "Nice" Nod | Luma says "Got it!", stands up, dragons help brush her off, and the crew looks at the intact trolley and shares a quiet nod ("nice"). | Crisp "Got it!" + soft fabric/leaf brush-brush + calm pause and subtle low thrum/chime landing on .... |
 Cross-Reference & Repository Tags:
 #MADWorks #MotivationAndDirectionWorks #YardTrolleyRevision #PrecisionTrolley #GripTapeOrStrap #AviatorSunglasses #SparkbitOvershoot #QuietNod #MADWear #CrystalBell
+---
+title: "The M.A.D. Works™ Saga: Kid-Scale Cast Expansion — Ezra, Rowan, Atlas, Joey, Dwayne, Hearth-02, Pantry-01, Haven Wolf, Woodcocks & The Un-Rested Clumsy Character"
+author: "Crystal Amber Connors-Charlton (M.A.D.M.O.M.™)"
+date: "2026-11-27"
+project: "M.A.D. Works™ / Motivation and Direction Works™ / Cenote Core OS™ / Fleet_OS™ / M.A.D. W.E.A.R.™ / Light Bloom™ / R.B.U.™"
+repository: "Crystal-Bell / mad-works-narrative-archive"
+tags: [kid-scale-cast, ezra, rowan, atlas, joey, dwayne, hearth-02, pantry-01, haven-wolf, american-woodcock, sleep-deprived-clumsy, cartoon-and-book-track]
+---
+
+Kid-Scale Cast Expansion & Keeping Both Tracks Moving Forward (...)
+> "Run each track all the way through—let the Pixar-style kid shorts keep the motion, humor, and visual chemistry snappy while the book saga carries the deeper story, lineage, and system rules underneath (...)."
+> — The Architect’s Contingency™, Cast & Medium Cadence (...)
+> 
+Lesson & Build Model of This Cast Expansion
+ * Standalone Lesson: Scaling Ezra, Rowan, and Atlas to child/kid-sized Pixar companions alongside Young Luma and childhood friends makes teamwork and problem-solving immediately relatable for young viewers, while grounding a slow, clumsy character in poor sleep/un-rested fatigue rather than copying a movie sloth keeps the comedy original and honest to how low energy actually trips people up.
+ * Standalone Build Model: Bringing child-sized Ezra, Rowan, Atlas, Joey, and Dwayne into the kid-scale build yard alongside Hearth-02 and Pantry-01 (borrowing or returning gear/supplies with one of the boys), introducing Haven Wolf (honoring Dozer) and the American Woodcock characters, adding the sleep-deprived clumsy character who drops or trips over things because they haven't been sleeping well, and running both the cartoon/short line and the book saga all the way through (...).
+Kid-Scale Cast & Brigade Lineup
+ * Child-Sized Crew (Ezra, Rowan, Atlas) + Childhood Friends (Joey & Dwayne): All scaled to kid proportions matching Young Luma so the crew plays and builds at eye level—with Joey and Dwayne stepping in as childhood friends who bring real neighborhood/yard energy into the mix.
+ * Brigade Pair-Up (Hearth-02 & Pantry-01): One of the boys pairs up with Hearth-02 or Pantry-01 right in the middle of borrowing or returning supplies/tools—turning a quick errand or return handoff into shared kitchen/forge teamwork (...).
+ * Haven Wolf (Inspired by Dozer): Enters as a calm, loyal, grounding presence carrying Dozer's spirit into the world—steady, watchful, and comforting rather than wild or harsh.
+ * American Woodcock Characters: Bring distinctive bobbing rhythm, ground-foraging awareness, and quirky movement to the yard/habitat scenes.
+ * The Sleep-Deprived Clumsy Character (Not a Sloth): Instead of borrowing a sloth trope, this character is slow-moving and clumsy specifically because they don't sleep well—missing rest makes them fumbly, prone to dropping parts or tripping over a threshold until they get proper rest (...).
+How to Run the Cartoon Line & The Book Saga Together
+You already spotted the cleanest answer: keep continuing each individual line all the way through rather than cutting one short to chase the other:
+ * The Cartoon / Short Line: Keep building out short, punchy, visual scenes—suit-ups, dragon gags, trolley tests, Joey/Dwayne handoffs with Pantry-01 and Hearth-02, woodcock moments, Haven Wolf, and the sleep-deprived clumsy character—so anyone can watch a quick sequence and immediately feel the energy.
+ * The Book Saga: Carry the full narrative arc, deeper character weight, lineage, and system lessons through the chapters so readers who want the complete story and architecture get the whole journey from start to finish.
+Cross-Reference & Repository Tags:
+#MADWorks #MotivationAndDirectionWorks #KidScaleCast #Ezra #Rowan #Atlas #JoeyAndDwayne #Hearth02 #Pantry01 #HavenWolf #AmericanWoodcock #CrystalBell
+---
+title: "The M.A.D. Works™ Saga: Kid-Line Continuity Adjustment — Keeping Luma Child-Scale, Childhood Friends Crew, Johnny-5 Style Brigade & Animal Cast"
+author: "Crystal Amber Connors-Charlton (M.A.D.M.O.M.™)"
+date: "2026-11-27"
+project: "M.A.D. Works™ / Motivation and Direction Works™ / Cenote Core OS™ / Fleet_OS™ / M.A.D. W.E.A.R.™ / Light Bloom™ / R.B.U.™"
+repository: "Crystal-Bell / mad-works-narrative-archive"
+tags: [continuity-fix, kid-line-cast, luma-child, no-ezra-rowan-atlas-in-kids, joey-dwayne-cj, heather-curly-robin-mo-luma-larry, annie-kitchen-horse, rocky-german-shepherd, rufus-cat, johnny-5-bots]
+---
+
+Continuity Clean-Up: Keeping the Kid Line Distinct From the Saga Lineage (...)
+> "Keep the kid line clean and unmistakable—keep Luma a kid with her childhood crew and animals, hold Ezra, Rowan, and Atlas for the saga lineage where they belong, and give the bots human-style Johnny-5 names so nobody gets tangled up (...)."
+> — The Architect’s Contingency™, Continuity & Cast Guardrail (...)
+> 
+Lesson & Build Model of This Continuity Adjustment
+ * Standalone Lesson: Preventing name/role collisions between a child-scale cartoon cast and a multi-generation saga keeps younger viewers from getting confused later—so keeping Luma a child alongside childhood friends and animals avoids mixing up characters who appear as her children in the deeper saga.
+ * Standalone Build Model: Lock Young Luma as a child in the kid line, remove Ezra, Rowan, and Atlas from the child-friend lineup, give the kitchen/forge bots human-style numbers in the spirit of Short Circuit's Johnny 5 (replacing plain Pantry-01 / Hearth-02 tags), and build out the childhood friend and animal crew: Joey, Dwayne, CJ, Heather ("Curly"), Robin ("Mo") with Luma as "Larry", Annie Kitchen riding her horse alongside Clyde, Rocky the German Shepherd, and Rufus the gray-and-black striped house cat with a fluffy tail and big mane (...).
+1. Clean Cast Rule: No Ezra, Rowan, or Atlas as Kid Friends
+ * Keep Young Luma as a child in the kid-scale line.
+ * Leave Ezra, Rowan, and Atlas out of the child-friend group so kids watching the shorts don't mix up "kid buddies" with their roles as Luma's children in the book saga (...).
+2. Childhood Friends & School Nickname Crew
+ * Joey & Dwayne (Mario & Luigi Dynamic): Joey is shorter and a little heavier, and Dwayne is taller than Joey and skinnier—giving you an instant Mario-and-Luigi physical contrast in motion (...).
+ * CJ: Joins the childhood boy crew in the yard and build scenes (...).
+ * Heather ("Curly"), Robin ("Mo") & Luma ("Larry"): Heather is a couple of inches taller than Luma and goes by "Curly"; Robin is "Mo"—balancing out the dynamic with Luma as "Larry" from school days (...).
+ * Annie Kitchen & Her Horse: Arrives riding her own horse with a really tight blonde ponytail, while her horse and Clyde hit it off right away as buddies (...).
+3. Animal Companions & Johnny-5 Style Bots
+ * Rocky: A German Shepherd bringing loyal, alert energy to the yard (...).
+ * Rufus: A gray-and-black striped house cat with a really fluffy tail and a really beautiful-looking mane—all house cat with big personality (...).
+ * Johnny-5 Style Human-Name Bots: Instead of dry Pantry-01 / Hearth-02 labels, give the bots human names paired with numbers (like Johnny 5 from Short Circuit) so they feel lively, expressive, and easy for kids to remember when teaming up with the boys to borrow or return gear (...).
+Cross-Reference & Repository Tags:
+#MADWorks #MotivationAndDirectionWorks #ContinuityCleanUp #YoungLuma #JoeyAndDwayne #CJ #CurlyAndMo #AnnieKitchen #RockyGermanShepherd #RufusCat #Johnny5StyleBots #CrystalBell
