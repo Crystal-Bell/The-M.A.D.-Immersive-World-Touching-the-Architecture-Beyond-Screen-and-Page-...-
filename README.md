@@ -467,3 +467,33 @@ Animator & Sound-Designer Add-On (Revised Trolley & Safety-Grip Beats)
 | Beat 3 — Precision Trolley Check & Grip/Strap Upgrade | Luma and the dragons inspect the trolley—finding its precision mechanics unharmed—and mark a quick upgrade adding grip/traction tape and securing straps to the deck. | Calm mechanical clack-spin check + grip-tape zip-press / strap click + dragon relief sigh into .... |
 Cross-Reference & Repository Tags:
 #MADWorks #MotivationAndDirectionWorks #TrolleySequence #AviatorGlasses #PrecisionTrolley #GripTapeAndStraps #MADWear #BushLanding #DragonRelief #CrystalBell
+---
+title: "The M.A.D. Works™ Saga: Revised Yard Trolley Test — Scale Calibration, Precision Trolley, Aviator Shades & Sparkbit Overshoot"
+author: "Crystal Amber Connors-Charlton (M.A.D.M.O.M.™)"
+date: "2026-11-27"
+project: "M.A.D. Works™ / Motivation and Direction Works™ / Cenote Core OS™ / Fleet_OS™ / M.A.D. W.E.A.R.™ / Light Bloom™ / R.B.U.™"
+repository: "Crystal-Bell / mad-works-narrative-archive"
+tags: [yard-trolley-revision, scale-calibration, precision-mechanics, aviator-sunglasses, sparkbit-overshoot, brush-off-teamwork, quiet-nod, mad-wear, crystal-bell]
+---
+
+Revised Yard Trolley Sequence: Scale Tuning, Precision Trolley & The Overshoot Gag (...)
+> "The trolley wasn't broken—it held its line with clean precision. The real lesson was footing and traction on the deck, so add grip tape or a safety strap next time, brush off the leaves together, and give a quiet nod when the machine proves itself (...)."
+> — The Architect’s Contingency™, Yard Trolley Revision (...)
+> 
+Lesson & Build Model of This Revision
+ * Standalone Lesson: Scaling proportions to the audience and testing human footing separately from machine reliability prevents blaming good hardware for a traction or stance gap—turning a wild ride into a smart grip-tape / safety-strap upgrade.
+ * Standalone Build Model: Refining the miniature yard trolley track to a kid-friendly, well-proportioned scale (tuned smaller than a full adult-height stride so Young Luma and younger viewers read the proportion naturally), keeping the trolley mechanics running cleanly around the turn, adding Luma slipping on her aviator sunglasses right before rolling down the hill, having Sparkbit overshoot a couple of feet past the bushes into a soft leafy branch, and ending with a team brush-off, a look at the intact trolley, and a quiet "nice" nod (...).
+Updated Scene Walk-Through: Setting Off, The Overshoot & The Quiet Nod
+Picking up right after the balance brace, Luma steps onto the flat-car trolley along the miniature yard track—scaled down so it fits her Pixar proportions and appeals naturally to younger kids rather than feeling oversized against an adult height reference (...).
+Before she starts rolling down the gentle hill, Luma spots the fun ahead and slips her aviator sunglasses on just before the dragons even notice she's getting ready to go. Once she's standing on the deck, the trolley starts down the slope and picks up speed—and because Luma didn't have grip tape or a safety strap locked in yet, she doesn't stand steady enough when the trolley takes the turn (...).
+Crucially, the trolley itself is spot-on—smooth wheels, true axles, and clean tracking around the bend. It's Luma who loses her steady footing and flies off into the bushes (...).
+All three dragons race to catch up. Luma lands in the bushes, while Sparkbit—charging hard behind her—overshoots by a couple of feet and bumps into a soft leafy branch of a nearby tree or bush rather than anything sharp or heavy (...).
+Right then, Luma’s clear "Got it!" rings out. She gets up, the dragons help brush the leaves and dust off her M.A.D. W.E.A.R.™, and everyone checks the trolley sitting cleanly on the line in perfect working order (...). No big speech needed—just a quiet, appreciative nod all around, like "nice." (...)
+Animator & Sound-Designer Add-On (Revised Trolley, Overshoot & Nod)
+| Beat | Visual Prompt (Animator) | Sound & Mix Prompt (Sound Designer) |
+|---|---|---|
+| Beat 1 — Aviator Shades & Hill Roll | Luma stands on a kid-proportioned miniature yard trolley, slips on her aviator sunglasses before the dragons notice, and rolls down the small hill. | Quick glasses tink-slide + clean, steady miniature wheel roll picking up tempo (...). |
+| Beat 2 — Turn, Footing Slip, Bush Landing & Sparkbit Overshoot | Luma loses steady footing on the curve (showing why grip tape or a safety strap is needed) and tumbles into bushes while the trolley stays cleanly on track; Sparkbit races past and overshoots a couple of feet into a soft leafy branch. | Smooth precision wheel hum-whir + sudden foot-slip scuff + bush rustle + soft leafy thwump-rustle as Sparkbit overshoots. |
+| Beat 3 — "Got It!", Brush-Off & Quiet "Nice" Nod | Luma says "Got it!", stands up, dragons help brush her off, and the crew looks at the intact trolley and shares a quiet nod ("nice"). | Crisp "Got it!" + soft fabric/leaf brush-brush + calm pause and subtle low thrum/chime landing on .... |
+Cross-Reference & Repository Tags:
+#MADWorks #MotivationAndDirectionWorks #YardTrolleyRevision #PrecisionTrolley #GripTapeOrStrap #AviatorSunglasses #SparkbitOvershoot #QuietNod #MADWear #CrystalBell
