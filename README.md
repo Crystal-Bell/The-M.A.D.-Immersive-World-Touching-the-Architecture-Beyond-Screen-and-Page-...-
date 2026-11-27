@@ -198,3 +198,36 @@ Holographic Table & Print Win | Keyframe 05: Pixar-style 3D animation over-the-s
  * Stem 2 — Gear & Suit-Up Foley: Distinct, tactile mechanical clicks (MAT-TPU-02 clip locks, hook-and-loop patch tear, electric screwdriver spin, half-finger glove cinch, boot heel thuds).
  * Stem 3 — Dragon Vocalizations & Comedy: Non-verbal chirps, Sparkbit's embarrassed smoke-puff wheeze, Dragon 2's muffled "what the heck" warble behind its claws, and Dragon 3's deadpan huff after the wing-slap.
 
+---
+title: "M.A.D. Works™ Animator & Sound-Designer Prompt Sheet: Young Luma Suit-Up & The Three-Dragon Chain Reaction"
+author: "Crystal Amber Connors-Charlton (M.A.D.M.O.M.™)"
+date: "2026-11-27"
+project: "M.A.D. Works™ / Motivation and Direction Works™ / Cenote Core OS™ / Fleet_OS™ / M.A.D. W.E.A.R.™ / Light Bloom™ / R.B.U.™"
+repository: "Crystal-Bell / mad-works-narrative-archive"
+tags: [animator-prompt-sheet, sound-designer-prompt-sheet, sparkbit, murmur-wing, ember-dragon, young-luma, foley-sync, its-a-forge-day, crystal-bell]
+---
+
+Animator & Sound-Designer Prompt Sheet: Young Luma Suit-Up & The Three-Dragon Gag (...)
+> "Keep the timing sharp on the beat, let the three dragons carry the slapstick chain in clean visual beats, and give every strap, clip, wing-tap, and boot stomp its own unmistakable sound in the mix (...)."
+> — The Architect’s Contingency™, Animation & Foley Production Sheet (...)
+> 
+1. Character & Visual Lock (For Image / Keyframe / Video Prompts)
+ * Sparkbit (The Fire-Happy Dragon): Small, charcoal-and-black dragon with expressive eyes and a habit of sneezing out a sudden puff/ball of fire at the worst moment.
+ * Murmur Wing (The Dodging Dragon): Small purple-and-charcoal/black dragon who ducks fast, covers his face, and shoots a sharp "what the heck?!" evil look right back at Sparkbit.
+ * Ember Dragon (The Lighter-Colored Peacekeeper/Tapper): Lighter-toned small dragon who taps Sparkbit right on top of the head with a wing for setting off fire.
+ * Young Luma: Pixar-style young builder suiting up in modular M.A.D. W.E.A.R.™ gear (matte black & rose gold accents, snap-and-clip cargo/flat/sheath/tech pouches on utility pants, compact electric screwdriver & multi-tool, half-finger gloves with wrist straps, carbon-fiber visor, aviator sunglasses, and heavy boots) while a mirror in the background catches her final gear check.
+ * Audio Bed: "It's a Forge Day"—keep the brass/percussion groove driving underneath while bringing foley hits crisp and forward on every physical action.
+2. Beat-Synced Keyframe & Video Prompt Table
+| Beat / Window | Visual Keyframe & Motion Prompt (Animator) | Foley & Mix Prompt (Sound Designer) |
+|---|---|---|
+| Beat 1 (0:00–0:07) — Pouch & Tool Suit-Up | Pixar-style Young Luma in The Forge snaps modular M.A.D. W.E.A.R.™ pockets onto her utility pants and slides her compact electric screwdriver and multi-tool into her thigh sheath; in the background, charcoal-and-black Sparkbit sneezes out a small fireball. | Crisp nylon slide + clack-lock clip snap on the snare; electric screwdriver whir-click; sudden comic achoo-poof! fireball sneeze tucked slightly behind the beat. |
+| Beat 2 (0:07–0:13) — Dodge, Side-Eye & Wing Tap | Purple-and-charcoal Murmur Wing ducks low, throws a wing/arm across his face to dodge the fireball, and glares back at Sparkbit with a sharp "what the heck" evil look; right then, lighter-colored Ember Dragon taps Sparkbit squarely on top of the head with a wing. | Fast air whoosh-duck + thwap-tap wing slap on Sparkbit's head synced right to the percussion hit + comical low grumble/stink-eye sting. |
+| Beat 3 (0:13–0:20) — Glove Strap, Visor & Mirror Check | Young Luma pulls on her half-finger gloves, cinches the wrist straps tight, flips down her carbon-fiber visor and aviator sunglasses, and glances at a shop mirror in the background—adjusting her final piece of wear with a satisfied grin that she likes the look. | Glove cinch-snap, visor click, sunglasses tink, and a bright upbeat musical lift as she checks the mirror. |
+| Beat 4 (0:20–0:27) — The Misread High-Five | Facing toward the foreground as Sparkbit gets whacked/flinches or reacts in the background, Young Luma raises her gloved hand for a celebratory high-five—and Murmur Wing steps right into the frame, happily high-fiving her hand because he thinks Young Luma is high-fiving him! | Crisp gloved SLAP! high-five right on a strong drum accent + cheerful chirp from Murmur Wing, while Sparkbit rubs his head in the background. |
+| Beat 5 (0:27–0:36) — Boot Stomp & R.B.U. Table Rise | Young Luma plants her stance and drops both heels into a solid boot stomp on the Forge floor as the Light Bloom™ 3D holographic table powers up ahead of her, showing a prototype ready to test and 3D-print. | Twin heavy rubber-sole BOOT STOMPS locked to the kick drum + rising holographic hum-chime + clean ... end mark. |
+3. Sound-Design & Mix Rules
+ * Separate Lanes Before Final Mix: Keep (a) the "It's a Forge Day" track, (b) character/dragon foley (sneezes, wing-taps, high-fives), and (c) suit-up mechanical sounds (zippers, clips, straps, boot stomps) on separate stems so timing tweaks don't muddy the groove.
+ * Don't Bury the Gag: Leave a tiny micro-pocket of space around the fireball sneeze, the wing-tap on Sparkbit's head, and the high-five slap so the comedy lands cleanly without drowning out the song.
+ * End on Momentum: Let the final boot stomp and holographic table chime ring cleanly into the three-dot ... signature that flickers in the bottom right corning like a loading pinwheel or page.
+Cross-Reference & Repository Tags:
+#MADWorks #MotivationAndDirectionWorks #AnimatorPromptSheet #SoundDesignerPromptSheet #Sparkbit #MurmurWing #EmberDragon #YoungLuma #FoleySync #MADMOM #CrystalBell
