@@ -1,4 +1,93 @@
 ---
+title: "M.A.D. Ecosphere™ 1-Hour Visitor Walkthrough: Dual-Preference Token & Legacy Button Experience"
+author: "Crystal Amber Connors-Charlton (M.A.D.M.O.M.™)"
+date: "2026-11-27"
+project: "M.A.D. Works Systems™ / M.A.D. Ecosphere™ / Haven Sphere™ / Haven Lock™ / Haven Link™ / MAD Core™ / M.A.D. W.E.A.R.™"
+repository: "Crystal-Bell / mad-works-narrative-archive"
+tags: [mad-ecosphere, one-hour-walkthrough, preference-buttons, legacy-compatibility, adaptive-experience, haven-sphere, mad-core, crystal-bell]
+---
+
+M.A.D. Ecosphere™ — The Same-Hour Walkthrough (...)
+Two visitors enter the M.A.D. Ecosphere™ circular hedgerow gate together at 10:00 AM and exit together at 11:00 AM, walking the exact same physical path without splitting up or delaying each other (...).
+ * Visitor A (Leo, age 9): Prefers quiet sound (sensitive to loud chimes), fast visual/tactile pace, high-contrast amber/blue cues, and hands-on story discovery (...). He clips his preference button onto his shoe strap (...).
+ * Visitor B (Elena, retired machinist): Prefers clear spoken audio, deep technical engineering detail, rose-gold/white high-legibility lighting, and steady analytical pacing (...). She pins her preference button onto her shirt collar (...).
+Both buttons work seamlessly across modern Haven Link™ proximity sensors and legacy mechanical/optical readers (...).
+Minutes 00–12: The Angled Hedgerow Entry & Preference Lock (...)
+At the angled blackberry hedgerow threshold, low floor-level optical readers catch the button on Leo's shoe while a doorway collar sensor reads Elena's lapel token (...). Neither visitor touches a phone or fills out a long form (...).
+ * Leo's Experience: Soft amber path-lighting pulses gently along the ground edge to show the sideways entry angle through the hedge (...). No loudspeaker chimes—just a subtle wrist/pocket pulse and a visual icon showing how the angled brush blocks wind and sightlines (...).
+ * Elena's Experience: A focused directional bone-conduction/narrow-beam speaker at ear height delivers a crisp 20-second breakdown of the hedge's windbreak geometry and deflection angles (...).
+Minutes 12–28: Copper Pyramids & Solar-Arc Garden Beds (...)
+Stepping into the garden ring aligned with the east-to-west solar arc, both visitors pause beside a 51.83° / 60° / 109.5° copper pyramid frame over a capillary bed (...).
+ * Leo's Experience: Pressing his shoe button against a low stone touch-plate illuminates the copper frame in warm amber-blue light, showing how moisture climbs through the bed while a tiny Haven Sphere™ capsule drops from a globe-tree branch—holding a miniature collectible seed-pod token (...).
+ * Elena's Experience: Tapping her shirt button against the bench reader brings up the exact thermal gradient, copper conductivity specs, and Seven-Day Gate moisture logs directly on the station's MAD Core™ readout (...).
+Minutes 28–44: Figure-Eight Water Channels & The Forge Bay (...)
+Following the level-ground figure-eight Tesla-style water channel toward the open workshop bay, water turns the micro-hydro wheel and passes through copper, terracotta, and charcoal stages while Clyde rests calmly in corner hay (...).
+ * Leo's Experience: He drops a small buoyant test float into the figure-eight crossing throat and watches how the angled side pockets push it forward without any motor or pump—zero loud alarms, just clear visual flow markers (...).
+ * Elena's Experience: Her station readout displays the valvular conduit pressure differential, drop-head efficiency, and wet-scrubber particulate capture rates tracked by a branch builder wearing a matte black M.A.D. W.E.A.R.™ hat with an Emerald rectangular block (...).
+Minutes 44–60: The Living Archive Bench & Exit (...)
+In the final quarter-hour at the Cenote Core™ radial overlook, both visitors review what they built and observed before stepping back through the outer ring at 11:00 AM (...).
+ * Shared Timeline, Individual Depth: Leo leaves with a tactile capsule memory and a visual map of how water, wind, and shade connect; Elena leaves with a printed/synced technical summary sheet of the exact equations, material codes (MAT-TPU-02, HydroCap-01™), and MAD Core™ build logs (...).
+ * Zero Friction Between Guests: Neither guest waited in separate lines, wore clunky headsets, or forced the other to speed up or slow down—the environment itself adapted around their physical buttons within the exact same 60-minute window (...).
+Cross-Reference & Repository Tags:
+#MADWorksSystems #MADEcosphere #HavenSphere #HavenLink #MADCore #PreferenceButtons #AdaptiveExperience #CrystalBell
+---
+title: "MAD Core™ Hands-Free Wrist Unit: Technical Layout, Screen & Button Specification (Field Builders & Game Players)"
+author: "Crystal Amber Connors-Charlton (M.A.D.M.O.M.™)"
+date: "2026-11-27"
+project: "M.A.D. Works Systems™ / M.A.D. Ecosphere™ / Haven Sphere™ / Haven Lock™ / Haven Link™ / MAD Core™ / M.A.D. W.E.A.R.™"
+repository: "Crystal-Bell / mad-works-narrative-archive"
+tags: [mad-core, wrist-unit-spec, hands-free-ui, physical-buttons, legacy-fallback, game-and-field-ops, haven-link, crystal-bell]
+---
+
+MAD Core™ Hands-Free Wrist Unit — Technical & UI Specification (...)
+Built as a rugged, hands-free wrist or forearm-mounted utility module—taking the single-wrist field convenience of a Fallout Pip-Boy and translating it into M.A.D. Works Systems™ / Haven Link™ styling (...). It serves field builders (syncing with the MAD Core™ dashboard on Vercel, Raspberry Pods, and local site logs) and game characters / players (tracking build sites, inventory, environment states, and preference settings in a unified interface) (...).
+1. Physical Chassis & Ergonomic Layout (...)
+ * Housing & Palette: Matte-black ripstop/polymer outer shell with rose-gold bezel trim, recessed display glass, and a subtle ... mark along the lower wrist strap (...).
+ * Non-Interfering Form Factor: Low-profile dorsal/outer-wrist mount that clears work gloves, M.A.D. Grips+™ wrap bands, and garment cuffs so wrist flexion and tool reach stay unrestricted (...).
+ * Quiet / Mute-First Operation: Defaults to visual readouts and gentle vibration/haptic pulses rather than sudden chimes or loud alerts (...).
+2. Screen Zones & Readout Hierarchy (...)
+A single high-contrast, glare-readable screen divided into four fixed zones so users can read state at a glance without scrolling through menus (...):
+| Screen Zone | Position | Field Builder Mode (Real-World / Vercel Sync) | Game / Simulation Mode (Player / Character) |
+|---|---|---|---|
+| Top Status Bar | Top strip | Branch color indicator, offline/sync status (Haven Link™ / Pi node), battery & local temp/weather state (...) | Active zone/sector, sync/save state, sensory/pace profile icon, and time-step clock (...) |
+| Primary Site / Bay Pane | Center-left (~60%) | Active build bay or station (e.g., Jade Avenue manifold, Seven-Day Gate timer, water/air stage flow) (...) | Current build site, structure blueprint, or ecological loop status (...) |
+| Material & Checklist Rail | Right column (~40%) | Logged materials (MAT-TPU-02, MAT-RES-00), gate pass/hold state, and next physical step (...) | Craftable parts, resource counts, and active sequence step (...) |
+| Bottom Telemetry & ... Strip | Bottom bar | Last sync timestamp, sensor/check summary, and quick-action prompt (...) | Current modifier/preference tag (sound, pace, color theme) and ... ledger marker (...) |
+3. Tactile Button & Legacy Control Layout (...)
+Physical buttons matter even when touchscreens get wet, dusty, gloved, or paired with legacy park/field hardware (...):
+ * Left Edge — Mode & Branch Stepping ([UP] / [DOWN]): Steps smoothly through active bays, build sites, or Haven Sphere™ / M.A.D. Ecosphere™ sectors without lifting a heavy tool (...).
+ * Right Edge — Rotary / Step Dial + [CONFIRM]: Moves through checklist items or material entries and logs a clean check or note into MAD Core™ (...).
+ * Bottom Bezel — [LOG / FLAG] & [PREF / QUIET]:
+   * [LOG / FLAG] stamps a time-step observation (pass, hold for Seven-Day Gate, burr/friction note, or material check) (...).
+   * [PREF / QUIET] toggles sound/haptic intensity, color contrast theme, and pace/detail level—matching wearable preference buttons on shirt, hat, or shoe (...).
+4. Shared Schema Between Game & Real-World Modes (...)
+Both modes read and write the same lightweight record structure so a design tested in a game or simulation maps cleanly onto a real build site (...):
+ * Site / Node ID: Identifies the exact bay, garden bed, water channel, or virtual sector (...).
+ * Time-Step & Gate State: Records sequence order, test day count (e.g., Day 1–7 of the Seven-Day Gate), and verified vs. unverified status (...).
+ * Preference Profile: Stores chosen sound, pace, color, and learning/detail settings so stations and prompts match the user's comfort level automatically (...).
+Cross-Reference & Repository Tags:
+#MADWorksSystems #MADCore #HavenLink #HavenSphere #HandsFreeUI #PhysicalButtons #AdaptiveExperience #CrystalBell
+---
+title: "M.A.D. Works Systems™ Grounded Gear Architecture: Open-Ear Audio, Neck Collars, Optical/Color-Tint Frames & Clip Modules"
+author: "Crystal Amber Connors-Charlton (M.A.D.M.O.M.™)"
+date: "2026-11-27"
+project: "M.A.D. Works Systems™ / M.A.D. Ecosphere™ / Haven Sphere™ / Haven Lock™ / Haven Link™ / MAD Core™ / M.A.D. W.E.A.R.™ / Light Bloom™"
+repository: "Crystal-Bell / mad-works-narrative-archive"
+tags: [grounded-experience, open-ear-audio, neck-collar-air, optical-color-frames, clip-modules, valerian-contrast, no-vr-isolation, crystal-bell]
+---
+Keeping Everyone Grounded: Open-Ear, Neck-Collar, Glasses & Clip Options (...)
+​Instead of isolating people inside a closed VR headset like a disconnected bubble, choice-based grounded gear keeps every person physically present in the real world—able to see the actual trees, water, tools, and each other—while tailoring audio, airflow, and visual cues to how they actually learn and feel comfortable (...).
+​When your camera records the scene, the physical world stays real and visible rather than hiding behind virtual walls (...).Four Grounded Gear Choices (Let Each Person Pick Their Own) (...)
+​Because people have different sensory tolerances, habits, and eyewear needs, make choice the rule instead of forcing one single device onto everyone (...):
+​1. Open-Ear / Over-Ear Audio (...): Open-ear or lightweight over-ear/bone-conduction audio lets someone hear their chosen learning voice, cue, or music while keeping their ear canal open to real wind, water, footsteps, and voices in the room (...).
+​2. Neck-Collar Air & Sound Module (...): A wearable neck collar—similar to a personal neck fan/cooler—can combine gentle localized airflow with nearby audio cues, keeping the person cool and physically anchored without sealing their ears or eyes (...).
+​3. Glasses Option (Prescription, Color-Tint / Colorblindness & Temple Audio) (...): For someone who already wears glasses—or uses tinted/color-correcting lenses—frames can pair optical clarity or color-contrast filtering with subtle temple audio/cues, without turning the lens into a heavy blindfold (...).
+​4. Clip-On Module for Hat, Shirt, Collar, or Strap (...): A compact clip module attaches cleanly to a hat brim, shirt placket, collar, or wrap strap so people who hate headsets or heavy neck gear can still get gentle cues or preference signaling (...).How They Fit Together in One Shared Space (...)Gear Option Best For Grounding & Real-World Awareness
+Open-Ear / Over-Ear Audio Listeners who want clear voice/music cues without losing room awareness (...) Leaves ears open to ambient surroundings and conversation (...)
+Neck-Collar Air + Audio People who get warm, tense, or prefer collar/shoulder weight over head pressure (...) Cools neck/shoulder zone while keeping ears and eyes free (...)
+Glasses (Color/Optical + Audio) Eyewear wearers or folks benefiting from color-contrast/tint lenses (...) Supports visual contrast/comfort while keeping real-world sightlines intact (...)
+Hat / Shirt / Strap Clip Minimalists or people who want simple clip-on placement (...) Light footprint with zero head squeeze or neck bulk (...)Cross-Reference & Repository Tags:
+#MADWorksSystems #MADEcosphere #GroundedDesign #OpenEarAudio #NeckCollar #MADWEAR #CrystalBell---
 title: "M.A.D. Works™ Workshop Dance Solo Clip: Intense Groove, Ice-Skater Spin, Dizzy Tumble & Wing-Fan Rescue"
 author: "Crystal Amber Connors-Charlton (M.A.D.M.O.M.™)"
 date: "2026-11-27"
