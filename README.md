@@ -408,3 +408,33 @@ Animator & Sound-Designer Add-On (Bedtime & Birdhouse Hole Marks)
 | Beat 2 — The Marked Holes & Settle-In | Close-up on the sidewall birdhouse holes: Murmur Wing at the SLEEP / REST / sleeping-dragon hole, Sparkbit at the flame + Sharpie/claw-scratched SPARKBIT hole, and Ember Dragon at the AMBER (A crossed out, E written over) → EMBER hole before lights dim to .... | Quiet click-thud of tiny claws landing on wood + soft drowsy yawn/chuckle + gentle fade into calm evening quiet (...). |
 Cross-Reference & Repository Tags:
 #MADWorks #MotivationAndDirectionWorks #BedtimeNooks #HomemadeBirdhouse #MurmurWing #Sparkbit #EmberDragon #AmberToEmber #CrystalBell
+---
+title: "The M.A.D. Works™ Saga: The 12-Inch Yard Flat-Car Track, Runaway Roll & M.A.D. W.E.A.R.™ Bush-Landing"
+author: "Crystal Amber Connors-Charlton (M.A.D.M.O.M.™)"
+date: "2026-11-27"
+project: "M.A.D. Works™ / Motivation and Direction Works™ / Cenote Core OS™ / Fleet_OS™ / M.A.D. W.E.A.R.™ / Light Bloom™ / R.B.U.™"
+repository: "Crystal-Bell / mad-works-narrative-archive"
+tags: [yard-flat-car, miniature-train-track, 12-inch-track, runaway-roll, bush-landing, mad-wear, protective-gear, balance-follow-up, dragon-relief, crystal-bell]
+---
+
+The 12-Inch Yard Flat-Car Test, Runaway Bend & M.A.D. W.E.A.R.™ Bush Cushion (...)
+> "Right after they steady your footing, you test the deck—and even when a flat car runs a little hot into a bend and lands in the bushes, good modular gear takes the hit while your crew exhales with relief (...)."
+> — The Architect’s Contingency™, Yard Haul & Field-Test Sequence (...)
+> 
+Lesson & Build Model of This Sequence
+ * Standalone Lesson: Backyard inventions for families work best when they bridge playful scale and real utility—so kids can enjoy a train-track setup while parents or grandparents can haul tools, soil, or plants across the yard—and when protective gear proves its worth during an unexpected fast run.
+ * Standalone Build Model: Right on the heels of the balance brace, testing a 12-inch-wide miniature yard train track (wide enough to plant a single boot across both ties) with a flat-car platform built for yard tools, materials, or plants for Mom or Grandma—including a gentle downhill run, a fast curve launch into soft bushes, a worried dragon catch-up, a confident "Got it!" from Luma in her M.A.D. W.E.A.R.™, and a big sigh of relief from the dragons (...).
+Scene Walk-Through: Standing Strong, Rolling Fast & Landing Soft
+Picking up right after the dragons steady Luma from tilting backward, she steps onto a flat-car yard prototype riding a miniature train track about 12 inches across—wide enough that a single boot can span both ties (...). The flat car is built as a practical backyard platform for kids and families: playful enough to feel like a yard train, sturdy enough for parents or grandparents to haul tools, garden supplies, or plants for Mom or Grandma (...).
+Luma stands right on top of the flat car to test its sturdiness. The deck holds solid. Behind her, the dragons watch her check the weight and balance, nudging and tapping each other on the shoulder with a proud "Good job, bro"—as if to say, "Yeah, you pulled that off."
+Then the flat car starts rolling down a gentle little slope along the laid-out track. At first it's smooth—and then it picks up speed faster than expected, shooting ahead while the dragons realize all at once, "Oh no, she took off!"
+Hitting the bend a little too hot, the flat car flies right off the rail and tumbles into a soft patch of yard bushes. The dragons race up behind it and skid to a sudden halt when they spot her tucked in the brush, wide-eyed and worried because they didn't get there fast enough to catch her before she went off-track.
+Before a single panicky word leaves their mouths, a clear "Got it!" rings out from Luma. She pops up unhurt, brushes a few leaves and twigs off her M.A.D. W.E.A.R.™—which absorbed the tumble cleanly—and one of the dragons lets out a huge breath, sinking down a little on its haunches like, "Whew... that was close." (...)
+Animator & Sound-Designer Add-On (Flat-Car Roll, Bush Landing & Relief Sigh)
+| Beat | Visual Prompt (Animator) | Sound & Mix Prompt (Sound Designer) |
+|---|---|---|
+| Beat 1 — Flat-Car Sturdiness Check & Shoulder Taps | Right after the balance recovery, Luma stands on a flat car along a ~12-inch-wide miniature yard track; the dragons watch and tap each other's shoulders approvingly ("good job, bro"). | Solid wood/steel deck clack-settle + light shoulder tap-tap + upbeat yard groove. |
+| Beat 2 — Runaway Speed, Bend Launch & Worry Stop | Luma rolls down a little slope, picks up speed, flies off the bend into bushes, and the dragons dash up and stop abruptly with worried expressions as they see her in the brush. | Accelerating wheel clickety-clack rising in pitch + leafy bush rustle-thud + sudden skid-stop scuff and quiet suspense beat. |
+| Beat 3 — "Got It!" Brush-Off & Dragon Relief Sigh | Luma says "Got it!", stands up, and brushes off her M.A.D. W.E.A.R.™ gear while a dragon exhales deeply and sinks down a little in relief ("whew, that was close"). | Crisp "Got it!" + fabric/leaf brush-off + long, exaggerated relief whew-sigh settling into .... |
+Cross-Reference & Repository Tags:
+#MADWorks #MotivationAndDirectionWorks #YardFlatCar #MiniatureTrainTrack #RunawayRoll #BushLanding #MADWear #BalanceFollowUp #DragonRelief #CrystalBell
