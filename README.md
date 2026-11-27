@@ -231,3 +231,91 @@ Animator & Sound-Designer Prompt Sheet: Young Luma Suit-Up & The Three-Dragon Ga
  * End on Momentum: Let the final boot stomp and holographic table chime ring cleanly into the three-dot ... signature that flickers in the bottom right corning like a loading pinwheel or page.
 Cross-Reference & Repository Tags:
 #MADWorks #MotivationAndDirectionWorks #AnimatorPromptSheet #SoundDesignerPromptSheet #Sparkbit #MurmurWing #EmberDragon #YoungLuma #FoleySync #MADMOM #CrystalBell
+---
+title: "M.A.D. Works™ Animator & Sound-Designer Prompt Sheet: Young Luma Suit-Up & The Three-Dragon Chain Reaction"
+author: "Crystal Amber Connors-Charlton (M.A.D.M.O.M.™)"
+date: "2026-11-27"
+project: "M.A.D. Works™ / Motivation and Direction Works™ / Cenote Core OS™ / Fleet_OS™ / M.A.D. W.E.A.R.™ / Light Bloom™ / R.B.U.™"
+repository: "Crystal-Bell / mad-works-narrative-archive"
+tags: [animator-prompt-sheet, sound-designer-prompt-sheet, sparkbit, murmur-wing, ember-dragon, young-luma, foley-sync, its-a-forge-day, crystal-bell]
+---
+
+Animator & Sound-Designer Prompt Sheet: Young Luma Suit-Up & The Three-Dragon Gag (...)
+> "Keep the timing sharp on the beat, let the three dragons carry the slapstick chain in clean visual beats, and give every strap, clip, wing-tap, and boot stomp its own unmistakable sound in the mix (...)."
+> — The Architect’s Contingency™, Animation & Foley Production Sheet (...)
+> 
+1. Character & Visual Lock (For Image / Keyframe / Video Prompts)
+ * Sparkbit (The Fire-Happy Dragon): Small, charcoal-and-black dragon with expressive eyes and a habit of sneezing out a sudden puff/ball of fire at the worst moment.
+ * Murmur Wing (The Dodging Dragon): Small purple-and-charcoal/black dragon who ducks fast, covers his face, and shoots a sharp "what the heck?!" evil look right back at Sparkbit.
+ * Ember Dragon (The Lighter-Colored Peacekeeper/Tapper): Lighter-toned small dragon who taps Sparkbit right on top of the head with a wing for setting off fire.
+ * Young Luma: Pixar-style young builder suiting up in modular M.A.D. W.E.A.R.™ gear (matte black & rose gold accents, snap-and-clip cargo/flat/sheath/tech pouches on utility pants, compact electric screwdriver & multi-tool, half-finger gloves with wrist straps, carbon-fiber visor, aviator sunglasses, and heavy boots) while a mirror in the background catches her final gear check.
+ * Audio Bed: "It's a Forge Day"—keep the brass/percussion groove driving underneath while bringing foley hits crisp and forward on every physical action.
+2. Beat-Synced Keyframe & Video Prompt Table
+| Beat / Window | Visual Keyframe & Motion Prompt (Animator) | Foley & Mix Prompt (Sound Designer) |
+|---|---|---|
+| Beat 1 (0:00–0:07) — Pouch & Tool Suit-Up | Pixar-style Young Luma in The Forge snaps modular M.A.D. W.E.A.R.™ pockets onto her utility pants and slides her compact electric screwdriver and multi-tool into her thigh sheath; in the background, charcoal-and-black Sparkbit sneezes out a small fireball. | Crisp nylon slide + clack-lock clip snap on the snare; electric screwdriver whir-click; sudden comic achoo-poof! fireball sneeze tucked slightly behind the beat. |
+| Beat 2 (0:07–0:13) — Dodge, Side-Eye & Wing Tap | Purple-and-charcoal Murmur Wing ducks low, throws a wing/arm across his face to dodge the fireball, and glares back at Sparkbit with a sharp "what the heck" evil look; right then, lighter-colored Ember Dragon taps Sparkbit squarely on top of the head with a wing. | Fast air whoosh-duck + thwap-tap wing slap on Sparkbit's head synced right to the percussion hit + comical low grumble/stink-eye sting. |
+| Beat 3 (0:13–0:20) — Glove Strap, Visor & Mirror Check | Young Luma pulls on her half-finger gloves, cinches the wrist straps tight, flips down her carbon-fiber visor and aviator sunglasses, and glances at a shop mirror in the background—adjusting her final piece of wear with a satisfied grin that she likes the look. | Glove cinch-snap, visor click, sunglasses tink, and a bright upbeat musical lift as she checks the mirror. |
+| Beat 4 (0:20–0:27) — The Misread High-Five | Facing toward the foreground as Sparkbit gets whacked/flinches or reacts in the background, Young Luma raises her gloved hand for a celebratory high-five—and Murmur Wing steps right into the frame, happily high-fiving her hand because he thinks Young Luma is high-fiving him! | Crisp gloved SLAP! high-five right on a strong drum accent + cheerful chirp from Murmur Wing, while Sparkbit rubs his head in the background. |
+| Beat 5 (0:27–0:36) — Boot Stomp & R.B.U. Table Rise | Young Luma plants her stance and drops both heels into a solid boot stomp on the Forge floor as the Light Bloom™ 3D holographic table powers up ahead of her, showing a prototype ready to test and 3D-print. | Twin heavy rubber-sole BOOT STOMPS locked to the kick drum + rising holographic hum-chime + clean ... end mark. |
+3. Sound-Design & Mix Rules
+ * Separate Lanes Before Final Mix: Keep (a) the "It's a Forge Day" track, (b) character/dragon foley (sneezes, wing-taps, high-fives), and (c) suit-up mechanical sounds (zippers, clips, straps, boot stomps) on separate stems so timing tweaks don't muddy the groove.
+ * Don't Bury the Gag: Leave a tiny micro-pocket of space around the fireball sneeze, the wing-tap on Sparkbit's head, and the high-five slap so the comedy lands cleanly without drowning out the song.
+ * End on Momentum: Let the final boot stomp and holographic table chime ring cleanly into the three-dot ... signature.
+Cross-Reference & Repository Tags:
+#MADWorks #MotivationAndDirectionWorks #AnimatorPromptSheet #SoundDesignerPromptSheet #Sparkbit #MurmurWing #EmberDragon #YoungLuma #FoleySync #MADMOM #CrystalBell
+---
+title: "M.A.D. Works™ Cliffhanger Ending Beat: The Dragon Race to the Table, Power-Up Hum & Loading Ellipses (...)"
+author: "Crystal Amber Connors-Charlton (M.A.D.M.O.M.™)"
+date: "2026-11-27"
+project: "M.A.D. Works™ / Motivation and Direction Works™ / Cenote Core OS™ / M.A.D. W.E.A.R.™ / Light Bloom™ / R.B.U.™"
+repository: "Crystal-Bell / mad-works-narrative-archive"
+tags: [cliffhanger-ending, dragon-race, rbu-table, power-up-hum, loading-ellipses, sparkbit, murmur-wing, ember-dragon, young-luma, foley-sync]
+---
+
+Cliffhanger Ending Beat: Racing to the Table & The Loading ... (...)
+That ending snaps the commercial shut on pure momentum instead of walking out a door. Rather than anyone heading outside, the action pivots straight across the room toward the R.B.U. / Light Bloom™ table while Young Luma is already geared up and the dragons are riding high from the high-five moment.
+Final Beat Breakdown (Cliffhanger Cut to ...)
+ * The Turn & Dash: Young Luma turns toward the worktable already pressing her start/build button to get straight to work, while Sparkbit, Murmur Wing, and Ember Dragon scramble in a mad dash across the room trying to beat her to the table.
+ * Color-Matched Dragon Perches: Along the edge or dedicated station zones of the table sit color-matched dragon-shaped spots—each one tinted to match its dragon (charcoal/black for Sparkbit, purple-and-charcoal for Murmur Wing, and lighter ember tone for Ember Dragon)—not mechanical push-buttons, just their spots to reach before Luma kicks off the build.
+ * The Power-Up Hum: As Luma hits her button and the dragons pile into their color-matched spots, an electrical power-up hum sweeps through the room as the holographic display lights up right on the cliffhanger frame.
+ * The Flickering Ellipses (...): Down in the bottom right corner, the three dots ... pulse and flicker like a loading pinwheel or loading page (1-2-3, 1-2-3)—cutting to black/freeze right as the system finishes loading into the next scene.
+Animator & Sound-Designer Add-On (End-Card Stinger)
+| Cue | Visual Prompt (Animator) | Sound & Mix Prompt (Sound Designer) |
+|---|---|---|
+| End Stinger (Last 4–6 Seconds) | Young Luma presses her button and steps to the table while Sparkbit, Murmur Wing, and Ember Dragon sprint across the floor to claim their color-matched dragon-shaped table spots; the holographic table glows bright on a cliffhanger frame as ... in the bottom right corner flickers in a 1-2-3, 1-2-3 loading loop. | Scrambling claws/wings + quick button press + rising electrical power-up hum and projection chime, followed by crisp, rhythmic 1-2-3, 1-2-3 loading ticks synced to the flickering ... in the bottom right. |
+Cross-Reference & Repository Tags:
+#MADWorks #MotivationAndDirectionWorks #CliffhangerEnding #DragonRace #RBUTable #PowerUpHum #LoadingEllipses #Sparkbit #MurmurWing #EmberDragon #YoungLuma
+---
+title: "M.A.D. Works™ Part Two Transition: Sweeping the Table, Carrying Light Bloom™ Outside & The Sunken Flagstone Fire Pit"
+author: "Crystal Amber Connors-Charlton (M.A.D.M.O.M.™)"
+date: "2026-11-27"
+project: "M.A.D. Works™ / Motivation and Direction Works™ / Cenote Core OS™ / Fleet_OS™ / M.A.D. W.E.A.R.™ / Light Bloom™ / R.B.U.™"
+repository: "Crystal-Bell / mad-works-narrative-archive"
+tags: [part-two-transition, go-outside, sweep-the-table, carry-projections, light-bloom, hydro-wheel, creek-water, strawberry-gutter, sunken-fire-pit, flagstone-seating, clyde-horse]
+---
+
+Part Two Transition: From Inside Work to the Living Yard, Creek & Sunken Fire Pit (...)
+> "Screens and tables are a workbench, not a cage—when the air gets warm and everybody needs fresh air, sweep the plan right up in your arms, step outside to the water and living rows, and set the work down where the real world breathes (...)."
+> — The Architect’s Contingency™, Indoor-to-Outdoor Transition (...)
+> 
+Lesson & Build Model of This Transition
+ * Standalone Lesson: Building inside is great for testing and prototyping, but kids and creators need a clear bridge back into the physical world—where moving water, fresh air, living plants, animals, and shared outdoor gathering spaces keep curiosity grounded in real life rather than staying stuck indoors.
+ * Standalone Build Model: A seamless indoor-to-outdoor handoff in Part Two where Luma and the dragons sweep the Light Bloom™ projections off the indoor table like a wipe-clean counter ("wax-on" arm sweep + spinning tails/wings), carry the live holographic projections straight outside to a matching outdoor flat-top worktable near the hydro wheel, creek, rain/strawberry gutters, trees/edibles/medicinals, Clyde coming over to say hello, and a sunken flagstone fire pit with ground flagstone and outdoor seating (...).
+Scene Walk-Through: Sweeping the Table & Stepping Into the Yard
+Inside the work bay, the crew has been building, testing, and tuning—everyone starting to get a little tired, and Luma feeling the warmth of the room and wanting fresh air outside (...).
+Instead of shutting down the work or leaving kids glued to an indoor table, Luma makes a broad, sweeping "wax-on" motion with her arm across the Light Bloom™ table—right as the dragons spin their tails and wings fast like a clean sweep across a counter—scooping the active holographic projections right up into her arms as if she's gathering every glowing model and blueprint off the surface (...).
+Carrying the whole glowing bundle of projections in her arms, Luma steps out into the open yard and walks right over to a matching flat-top outdoor worktable, setting the projections down with a decisive motion onto the new table outside (...).
+Now the scene opens into the living yard:
+ * Water & Motion: The hydro wheel turning steadily beside running creek water you can hear rushing nearby, while cool, fresh outdoor air fills the space (...).
+ * Living Rows & Gutters: Rain gutters and strawberry gutters feeding and framing trees, edibles, and medicinals growing right out in the open garden (...).
+ * Clyde's Greeting: Clyde—the bay-and-white horse with the white blaze on his face—wanders over calmly to say hello as the crew steps into the open air.
+ * Sunken Flagstone Fire Pit: Set into the ground is a dug-in sunken fire pit surrounded by large flagstone on the ground and outdoor seating, giving kids and adults a grounded place to gather, talk, and warm up without losing the outdoor connection (...).
+Animator & Sound-Designer Prompt Sheet (Part Two Outdoor Handoff)
+| Beat | Visual Prompt (Animator) | Sound & Mix Prompt (Sound Designer) |
+|---|---|---|
+| Beat 1 — Getting Warm & The Arm Sweep | Luma wipes her brow/gets warm inside after a long build session; Sparkbit, Murmur Wing, and Ember Dragon spin tails and wings fast as Luma sweeps her arm across the Light Bloom™ table, gathering all glowing projections into her arms in one clean motion. | Fast tail/wing whir-flutter + light holographic whoosh-scoop as the projections lift cleanly off the table. |
+| Beat 2 — Carrying Out & Dropping Onto the Outdoor Table | Luma carries the glowing projections out through the bay to an outdoor flat-top worktable and sets/throws them down onto the surface; in the background sit the hydro wheel, rain/strawberry gutters, trees, edibles, and medicinals, and Clyde walking over to greet her. | Footsteps shifting from indoor floor to outdoor path + crisp thump-settle as the projections land on the outdoor table + gentle creek water rush and outdoor breeze rising in. |
+| Beat 3 — Sunken Fire Pit & Ground Flagstone | Wide/panning view showing the dug-in sunken fire pit with large flagstone on the ground and outdoor seating beside the garden and creek, inviting kids and builders to gather outside. | Warm crackle/outdoor ambience blended cleanly with creek water and open-air calm (...). |
+Cross-Reference & Repository Tags:
+#MADWorks #MotivationAndDirectionWorks #PartTwoTransition #GoOutside #SweepTheTable #LightBloom #HydroWheel #CreekWater #StrawberryGutter #SunkenFirePit #FlagstoneSeating #ClydeHorse #CrystalBell
