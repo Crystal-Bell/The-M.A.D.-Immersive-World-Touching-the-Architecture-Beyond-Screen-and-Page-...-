@@ -815,3 +815,35 @@ Workshop Start, Numbered Gear & The Off-Day Reset (...)
 3. When It's Not a Build Day: The Reset Loop
 Not every day clicks into gear, and forcing it wastes energy. When a day or stretch feels off:
  * Step Out & Reset: Everybody shifts gears—going outside to play, drinking water, getting into the sunlight, and eating fresh fruit—before picking the build back up the next day organized and back in sync (...).
+---
+title: "M.A.D. Works™ Workshop Scene: Tuner Radio, Numbered Tools, Dragon Stations & Rhythm Mishaps"
+author: "Crystal Amber Connors-Charlton (M.A.D.M.O.M.™)"
+date: "2026-11-27"
+project: "M.A.D. Works™ / Motivation and Direction Works™ / Cenote Core OS™ / Fleet_OS™ / M.A.D. W.E.A.R.™ / Light Bloom™ / R.B.U.™"
+repository: "Crystal-Bell / mad-works-narrative-archive"
+tags: [workshop-scene, tuner-radio, custom-songs, numbered-tool-callouts, dragon-tool-stations, drum-solo-sync, sparkbit-dance, clumsy-drop-bump, crystal-bell]
+---
+
+Workshop Scene: Tuning the Dial, Calling Number Five & Bopping Off-Balance (...)
+> "Turn the old tuner dial until your own song locks in, call the part by its number so the crew hands it right over, and let the rhythm carry the room—even when a sparky dance gets a little too big for the bench (...)."
+> — The Architect’s Contingency™, Workshop Scene & Rhythm Beats (...)
+> 
+Scene Walk-Through: Dial In, Call the Number, Keep the Beat
+Morning light hits the workbench as Young Luma reaches over to an old-school tuner radio. Her fingers brush the dial, sweeping past a quick crackle of static and faint station tones until the needle locks cleanly onto one of her own songs—pulled from her music account and cataloged right in the repository (...).
+Almost instantly, the room shifts into motion. Sparkbit, Murmur Wing, and Ember Dragon stand at their own dragon tool stations, each dragon tending its dedicated hardware section—screwdrivers, sockets, fuses, and fasteners—and knowing right where each piece sits (...).
+Luma leans over the project and calls out a number instead of hunting around: "I need a number five." No guessing, no rummaging—the right driver or piece comes straight off the organized shelf or M.A.D. W.E.A.R.™ pouch right into her hand (...).
+As the song's chorus hits, rhythm takes over the bench. Luma taps a wrench against a bracket in time while the dragons break into a drum-solo synchronization across random surfaces—a socket tray, a metal lid, a wooden block—locking onto the same beat even when one of them barely notices they're doing it, while another lets out a quiet little giggle mid-tap (...).
+Everyone is bopping around to the same track when Sparkbit gets carried away dancing—bobbing fast, puffing a tiny harmless spark on the upbeat, and trying to mimic the melody. Spinning a half-turn too wide, Sparkbit nearly trips over a cord, bumps shoulders with another dragon, or almost drops a tool before catching it with a sheepish grin—right back on the beat a second later (...).
+Beat-by-Beat Script & Audio Cues
+| Beat | Visual Action | Dialogue, Music & Foley |
+|---|---|---|
+| 1. Tuner Lock-In | Luma turns the analog knob on an old-school tuner radio; the indicator needle settles onto the frequency for her custom song. | Mechanical dial tick-tick, brief static shhh-sweep, then a clear custom track locking in (...). |
+| 2. Station & Number Callout | Each dragon stands by its dedicated tool station (screwdrivers, sockets, fuses). Luma calls out "I need a number five" and gets the exact tool immediately. | Song groove underneath + "I need a number five" + clean tool clink-hand-off. |
+| 3. Drum Solo Sync & Giggle | Luma and the dragons tap tools and stray bench surfaces in a synchronized drum-solo pocket; everyone bops to the same beat, with one dragon giggling and another completely zoned in. | Crisp percussive tap-tink-thud drum solo layered over the song + soft dragon giggle. |
+| 4. Sparkbit's Dance & Near-Miss | Sparkbit dances hard, mimics the song, nearly trips/bumps into a teammate, and catches a slipping tool before bouncing right back into the groove. | Playful vocal/synth mimic + foot scuff + near-bump boing-catch + steady beat continuing into .... |
+Animator & Sound-Designer Add-On
+ * Visual Pacing: Keep the camera close enough on the bench to read Luma's numbered callout, the dragons' organized tool stations, and the physical comedy of Sparkbit's over-enthusiastic dance without losing the shared pulse of the room.
+ * Audio Mix: Balance the custom song so the analog radio dial transition, numbered callout, tool drum-solo taps, and Sparkbit's near-trip/catch stay crisp and readable.
+Cross-Reference & Repository Tags:
+#MADWorks #MotivationAndDirectionWorks #WorkshopScene #TunerRadio #NumberedToolCallouts #DragonToolStations #DrumSoloSync #SparkbitDance #CrystalBell
+
