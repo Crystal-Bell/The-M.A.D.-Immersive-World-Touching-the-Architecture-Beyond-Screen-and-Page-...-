@@ -378,3 +378,33 @@ Animator & Sound-Designer Add-On (Rest-Dragon & Drip-Bath Beats)
 | Beat 3 — Hose Drip Bird Bath & Can-Set-Down Return | While Luma drinks, the three dragons drink and splash like birds under a small hose/waterline leak, bicker playfully over the drip, then zip right back when Luma sets her can down on the table. | Steady drip-drip-drip + tiny water splash-chirps + playful dragon mumble-scuffle + sharp can-on-table clink-thud followed by an immediate zip back (...). |
 Cross-Reference & Repository Tags:
 #MADWorks #MotivationAndDirectionWorks #MurmurWing #RestDragon #FrustrationCue #RootBeerDelivery #BarqsRootBeer #SunglassesFix #BirdBathDrip #ThreeDragons #CrystalBell
+---
+title: "The M.A.D. Works™ Saga: Bedtime Nooks — Scattered Corners vs. The Homemade Sidewall Birdhouse & Marked Holes"
+author: "Crystal Amber Connors-Charlton (M.A.D.M.O.M.™)"
+date: "2026-11-27"
+project: "M.A.D. Works™ / Motivation and Direction Works™ / Cenote Core OS™ / M.A.D. W.E.A.R.™ / Light Bloom™ / R.B.U.™"
+repository: "Crystal-Bell / mad-works-narrative-archive"
+tags: [bedtime-nooks, homemade-birdhouse, sidewall-holes, murmur-wing-rest, sparkbit-sharpie-claw, ember-amber-to-ember, dragon-bedtime, crystal-bell]
+---
+
+Bedtime Nooks: Scattered Corners vs. The Sidewall Birdhouse & Marked Holes (...)
+> "At bedtime, small creatures can tuck into wild little hideouts all over the room—or curl up side by side inside a homemade sidewall birdhouse where every opening tells you who belongs right behind it (...)."
+> — The Architect’s Contingency™, Bedtime & Sanctuary Architecture (...)
+> 
+Lesson & Build Model of This Bedtime Detail
+ * Standalone Lesson: Winding down works best when each character has a clear, recognizable place to settle that matches their personality—whether scattered across quirky little hideouts or tucked side-by-side inside a shared homemade shelter with unmistakable visual markers (...).
+ * Standalone Build Model: Giving Murmur Wing, Sparkbit, and Ember Dragon either scattered cozy bedtime spots (under the crook of a leaf, along an edge of crown molding, or on a wood-shop ledge) or side-by-side bays inside a homemade birdhouse mounted on the sidewall, with distinct hand-marked openings over each hole: Murmur Wing labeled SLEEP / REST (or a picture of Murmur Wing sleeping), Sparkbit marked with a little flame or the word SPARKBIT written in Sharpie and scratched with a dragon claw, and Ember Dragon carrying the Amber → Ember mark (A crossed out and turned into an E so Amber becomes Ember) (...).
+Scene Walk-Through: How Bedtime Works
+When the day winds down, there are two ways the bedtime moment can play—or a fun blend where they explore quirky hideouts first and then settle into their dedicated sidewall birdhouse:
+ * Scattered Little Hideouts (The Wild & Quirky Route): Each dragon picks a funny, tucked-away corner of its own—curled under the crook of a broad leaf, balanced along the edge of crown molding, or tucked on a quiet wood-shop beam or shelf—each one claiming a totally different spot (...).
+ * Side-by-Side Inside the Homemade Sidewall Birdhouse (The Cohesive Route): Mounted along an interior sidewall is a homemade birdhouse with separate little entry holes side by side so the crew rests close together while still having their own distinct doorway (...):
+   * Murmur Wing's Hole (SLEEP / REST): Marked with a sleeping picture of Murmur Wing or clearly labeled SLEEP / REST—fitting Murmur Wing's role as the rest dragon (...).
+   * Sparkbit's Hole (Flame + Sharpie & Claw-Scratched SPARKBIT): Marked with a little flame or the name SPARKBIT looking almost like Sharpie lettering with a dragon-claw scratch right across it (...).
+   * Ember Dragon's Hole (AMBER → EMBER): Rooted in common sense and your middle name Amber—starting as AMBER with the A crossed out and replaced by an E so it reads EMBER (...).
+Animator & Sound-Designer Add-On (Bedtime & Birdhouse Hole Marks)
+| Beat | Visual Prompt (Animator) | Sound & Mix Prompt (Sound Designer) |
+|---|---|---|
+| Beat 1 — Quirky Corners or Birdhouse Approach | At bedtime, dragons tuck into fun little spots (under a leaf crook, on crown molding, or on a wood-shop ledge) or head toward a homemade birdhouse on the sidewall with side-by-side holes. | Soft evening room tone + gentle leaf rustle, wood tap, or tiny wing-flutter settling in. |
+| Beat 2 — The Marked Holes & Settle-In | Close-up on the sidewall birdhouse holes: Murmur Wing at the SLEEP / REST / sleeping-dragon hole, Sparkbit at the flame + Sharpie/claw-scratched SPARKBIT hole, and Ember Dragon at the AMBER (A crossed out, E written over) → EMBER hole before lights dim to .... | Quiet click-thud of tiny claws landing on wood + soft drowsy yawn/chuckle + gentle fade into calm evening quiet (...). |
+Cross-Reference & Repository Tags:
+#MADWorks #MotivationAndDirectionWorks #BedtimeNooks #HomemadeBirdhouse #MurmurWing #Sparkbit #EmberDragon #AmberToEmber #CrystalBell
