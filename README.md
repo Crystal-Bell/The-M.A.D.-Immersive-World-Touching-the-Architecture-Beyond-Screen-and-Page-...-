@@ -438,3 +438,32 @@ Animator & Sound-Designer Add-On (Flat-Car Roll, Bush Landing & Relief Sigh)
 | Beat 3 — "Got It!" Brush-Off & Dragon Relief Sigh | Luma says "Got it!", stands up, and brushes off her M.A.D. W.E.A.R.™ gear while a dragon exhales deeply and sinks down a little in relief ("whew, that was close"). | Crisp "Got it!" + fabric/leaf brush-off + long, exaggerated relief whew-sigh settling into .... |
 Cross-Reference & Repository Tags:
 #MADWorks #MotivationAndDirectionWorks #YardFlatCar #MiniatureTrainTrack #RunawayRoll #BushLanding #MADWear #BalanceFollowUp #DragonRelief #CrystalBell
+---
+title: "The M.A.D. Works™ Saga: Revised Trolley & Track Sequence — Scale Calibration, Aviator Glasses Cue & Precision Trolley Check"
+author: "Crystal Amber Connors-Charlton (M.A.D.M.O.M.™)"
+date: "2026-11-27"
+project: "M.A.D. Works™ / Motivation and Direction Works™ / Cenote Core OS™ / Fleet_OS™ / M.A.D. W.E.A.R.™ / Light Bloom™ / R.B.U.™"
+repository: "Crystal-Bell / mad-works-narrative-archive"
+tags: [trolley-sequence, scale-calibration, aviator-glasses-cue, precision-trolley, grip-and-strap-upgrade, mad-wear, bush-landing, dragon-relief, crystal-bell]
+---
+
+Revised Trolley & Track Sequence: Precision Mechanics, Aviator Glasses & Better Footing (...)
+> "A 12-inch yard reference makes sense at 5'10"–5'11", but in Pixar scale for young kids the track is proportioned cleanly to the character—and when a fast turn sends Luma into the bushes, the trolley itself isn't broken; she just wasn't strapped or gripped in tight enough for the curve (...)."
+> — The Architect’s Contingency™, Yard Haul & Field-Test Revision (...)
+> 
+Lesson & Build Model of This Revision
+ * Standalone Lesson: Honest troubleshooting separates mechanical failure from user footing—when a precision-built trolley runs cleanly through a curve while a rider slips or wasn't secured for lateral force, the takeaway isn't blaming the machine, it's adding proper deck grip, traction tape, or restraint straps before the next run.
+ * Standalone Build Model: Scaling the miniature yard track and flat trolley cleanly to Pixar/kid-friendly character proportions (with a real-world 5'10"–5'11" 12-inch reference note kept in the build log), adding a sly aviator-glasses flip/put-on before Luma rolls down the hill ahead of the dragons' notice, and upgrading the deck with non-slip grip/traction tape and securing straps after she brushes off in the bushes and they inspect the intact, high-precision trolley.
+Revised Scene Walk-Through: The Sly Shades, The Turn & The Intact Trolley
+Picking up right after the dragons steady Luma from tilting backward, she steps onto the flat-car trolley along the miniature backyard track—proportioned cleanly to her Pixar character scale so it fits naturally with young viewers and backyard family play, while preserving the ~5'10"–5'11" adult reference note in the engineering log.
+Before rolling down the little hill, Luma spots the fun of the run ahead of her, gets herself set on the deck, and slips/flips her aviator glasses on with a quick, mischievous grin—taking off before the dragons even notice she's already rolling.
+When the trolley hits the turn, the mechanics of the trolley itself hold true—smooth bearings, solid frame, precision alignment. The reason Luma ends up flying off into the bushes isn't a faulty machine; she simply didn't stand steady enough or strap in for the lateral pull of the turn.
+The dragons hustle over in a rush of worry, stop short when they spot her in the brush, and then breathe out in relief as Luma stands up, brushes the leaves and dirt off her M.A.D. W.E.A.R.™, and gives the word. Together they check the trolley—and sure enough, the precision trolley is completely fine and ran just like it should. That proves the real fix needed on the next pass: adding grip/traction tape and safety/securing straps to the platform so nobody slips off on a fast curve (...).
+Animator & Sound-Designer Add-On (Revised Trolley & Safety-Grip Beats)
+| Beat | Visual Prompt (Animator) | Sound & Mix Prompt (Sound Designer) |
+|---|---|---|
+| Beat 1 — Aviator Glasses & Sneaky Roll | Luma stands on the character-scaled trolley at the top of a gentle slope, puts on her aviator glasses with a playful grin, and starts rolling down before the dragons notice. | Crisp glasses tink/snap + sneaky upbeat musical cue + smooth wheel roll starting up. |
+| Beat 2 — The Turn, Bush Spill & "Got It!" | Trolley takes the turn cleanly on precision wheels while Luma slips/launches off into bushes due to unstrapped/un-gripped footing; dragons race up worried, then watch Luma stand up and brush off her M.A.D. W.E.A.R.™ | Wheel roll + leafy bush rustle-thud + worried dragon skids + "Got it!" and fabric brush-off. |
+| Beat 3 — Precision Trolley Check & Grip/Strap Upgrade | Luma and the dragons inspect the trolley—finding its precision mechanics unharmed—and mark a quick upgrade adding grip/traction tape and securing straps to the deck. | Calm mechanical clack-spin check + grip-tape zip-press / strap click + dragon relief sigh into .... |
+Cross-Reference & Repository Tags:
+#MADWorks #MotivationAndDirectionWorks #TrolleySequence #AviatorGlasses #PrecisionTrolley #GripTapeAndStraps #MADWear #BushLanding #DragonRelief #CrystalBell
