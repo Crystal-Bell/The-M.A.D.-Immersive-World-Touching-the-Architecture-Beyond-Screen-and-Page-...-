@@ -1,4 +1,32 @@
 ---
+title: "M.A.D. Works™ Workshop Dance Solo Clip: Intense Groove, Ice-Skater Spin, Dizzy Tumble & Wing-Fan Rescue"
+author: "Crystal Amber Connors-Charlton (M.A.D.M.O.M.™)"
+date: "2026-11-27"
+project: "M.A.D. Works™ / Motivation and Direction Works™ / Cenote Core OS™ / Fleet_OS™ / M.A.D. W.E.A.R.™ / Light Bloom™ / R.B.U.™"
+repository: "Crystal-Bell / mad-works-narrative-archive"
+tags: [workshop-dance-solo, ice-skater-spin, dizzy-tumble, wing-fan-rescue, dragon-comedy, young-luma, sparkbit, murmur-wing, ember-dragon, crystal-bell]
+---
+
+Workshop Dance Solo: The Big Spin, Dizzy Tumble & Wing-Fan Cool-Down (...)
+> "Let the music pull a dancer into a full-throttle solo—right up until a rapid ice-skater spin sends them dizzy onto the floor, leaving the rest of the crew to swoop in and fan off the heat (...)."
+> — The Architect’s Contingency™, Workshop Dance & Recovery Clip (...)
+> 
+Lesson & Build Model of This Clip
+ * Standalone Lesson: Letting a moment build from high-energy play into a silly physical wipeout and quick care from teammates keeps comedic energy warm, lighthearted, and grounded—nobody laughs at someone in a mean way when the whole crew jumps in right after to cool them down (...).
+ * Standalone Build Model: A drop-in workshop dance clip where music gets a dragon or character carried away into an intense dance solo, draws the whole workshop to a pause in amazement, ends in a fast ice-dancer spin, dizzy wobble, and fall, leaves them sweaty, and brings the other dragons swooping in to fan them with wings, arms, or hands (...).
+Scene Walk-Through: From Showstopper Solo to Dizzy Cool-Down
+While the custom track plays in the workshop, one of the characters—say Sparkbit—gets completely carried away and launches into an intense dance solo. Big footwork, sharp turns, full commitment to the beat—so lively that Luma and the rest of the room stop what they're doing and watch in genuine amazement and awe ("Whoa... look at him go!") (...).
+Right at the peak of the routine, Sparkbit tries something bold and silly: a rapid ice-dancer spin. The spin builds speed fast—until he loses his bearings, wobbles with spiral/dizzy eyes, and tumbles down onto the floor, panting and sweaty from going all out (...).
+Before the joke lingers too long, the other dragons swoop in—gliding or fluttering right up beside him—and fan him off with their wings, arms, or little hands to cool him down after the wild spin (...).
+Clip Beat Sheet (Drop-In Workshop Segment)
+| Clip Beat | Visual Action | Music, Voice & Foley |
+|---|---|---|
+| 1. The Solo & Room Pause | Dancer breaks into an intense, high-energy solo; Luma and the workshop crew pause and watch in amazement and awe. | Driving custom song beat + appreciative low "Whoa..." / quiet shop pause as eyes turn to the dancer. |
+| 2. Ice-Skater Spin, Dizzy Fall & Sweat | Dancer hits a fast ice-dancer spin, gets dizzy, tumbles down onto the floor, and sits up looking winded and sweaty. | Rising spin whir-whoosh + dizzy wobble-warble + soft floor thump-slide + winded pant-huff. |
+| 3. Swoop-In & Wing/Hand Fanning | The other dragons swoop in and fan the sweaty dancer using their wings, arms, or hands. | Quick wing swoosh-swoosh + rhythmic breeze fwoosh-fwoosh fanning air (...). |
+How This Fits Your Archive & Next Step
+You can drop this clip straight into any workshop or short episode whenever the music hits a high-energy break—or save it as a standalone funny M.A.D. Works™ short clip in your repository.
+
 title: "M.A.D. Works™ YouTube Format & Runtime Blueprint: Real-Time Episode Structure, 8–16 Min Shorts, Nap Episode & Runtime Inventory"
 author: "Crystal Amber Connors-Charlton (M.A.D.M.O.M.™)"
 date: "2026-11-27"
